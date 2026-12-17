@@ -1,5 +1,7 @@
 # Implementation Context: robo_imitate Project (Imitation Learning)
 
+> ⚠️ **MIGRATION NOTICE (Sep 2026):** Development has migrated to the **ReinFlow_IsaacSim** repository, which implements a state-of-the-art **Flow Matching** and **PPO (Reinforcement Learning)** pipeline. The `robo_imitate` project is now considered a legacy reference for data generation, ROS2 bridging, and the original Diffusion Policy baseline. Please refer to `ReinFlow_IsaacSim/context.md` for active development status.
+
 ## 1. General Environment Information
 * **Objective:** Run, train, and evaluate a *Diffusion Policy* for the Lite 6 robotic arm using the [MarijaGolubovic/robo_imitate](https://github.com/MarijaGolubovic/robo_imitate) repository.
 * **Host Hardware:**

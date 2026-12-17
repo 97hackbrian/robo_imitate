@@ -8,3 +8,22 @@ __pycache__/
 DATA*/
 imitation/data*
 *.safetensors
+*.STL
+*.stl
+*.obj
+*.OBJ
+*.STEP
+*.IGS
+*.stp
+*.step
+*.gbl
+*.gbr
+*.iges
+*.exr
+*.hdr
+*.glb
+*.rcInfo
+*.mtl
+# Escenas, recursos y scripts de Isaac Sim: no se suben a GitHub (se copian con croc; ver visuomotor_ros2/tools/sim/isaac_container/README.md).
+# Los 14 archivos que ya estaban en GitHub siguen versionados.
+xarm_bringup/isaac/
